@@ -1,0 +1,1 @@
+This repository is an archive to my tests and studies in PHP.
